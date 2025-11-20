@@ -1,0 +1,21 @@
+<h1>{{listing.NAME}}</h1>
+<img src="{{listing.thumbnail}}" alt="{{listing.NAME}}" width="400">
+
+<p><strong>Host:</strong> {{lookup listing "host name"}} ({{listing.host_identity_verified}})</p>
+<p><strong>Neighbourhood:</strong> {{listing.neighbourhood}}, {{lookup listing "neighbourhood group"}}</p>
+<p><strong>Room type:</strong> {{lookup listing "room type"}}</p>
+<p><strong>Price:</strong> {{listing.price}} (Service fee: {{lookup listing "service fee"}})</p>
+<p><strong>Minimum nights:</strong> {{lookup listing "minimum nights"}}</p>
+<p><strong>Number of reviews:</strong> {{lookup listing "number of reviews"}} | Rate: {{lookup listing "review rate number"}}</p>
+<p><strong>Last review:</strong> {{lookup listing "last review"}} | Reviews per month: {{lookup listing "reviews per month"}}</p>
+<p><strong>Availability 365:</strong> {{lookup listing "availability 365"}}</p>
+<p><strong>Property type:</strong> {{listing.property_type}}</p>
+<p><strong>Construction year:</strong> {{lookup listing "Construction year"}}</p>
+<p><strong>House rules:</strong> {{listing.house_rules}}</p>
+
+<h3>Images</h3>
+{{#each listing.images}}
+    <img src="{{this}}" alt="Listing Image" width="300">
+{{/each}}
+
+<a href="/">Back to All Listings</a>

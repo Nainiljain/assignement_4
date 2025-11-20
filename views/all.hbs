@@ -1,0 +1,10 @@
+<h1>All Listings</h1>
+<ul>
+    {{#each listings}}
+        <li>
+            <a href="/listings/{{id}}">{{NAME}}</a> - {{price}}
+            <a href="/delete/{{id}}">Delete</a>
+        </li>
+    {{/each}}
+</ul>
+<a href="/insert">Add New Listing</a>

@@ -1,0 +1,26 @@
+<h2>All Airbnb Listings</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Price</th>
+        <th>Actions</th>
+    </tr>
+
+    {{#each listings}}
+    <tr>
+        <td>{{this.id}}</td>
+        <td>{{this.title}}</td>
+        <td>${{this.price}}</td>
+
+        <td>
+            <a href="/listings/{{this.id}}">View</a> |
+            <a href="/delete/{{this.id}}" onclick="return confirm('Delete this listing?');">Delete</a>
+        </td>
+    </tr>
+    {{/each}}
+</table>
+
+<br>
+<a href="/insert">➕ Insert New Listing</a>
